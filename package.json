@@ -19,12 +19,12 @@
     "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "0.6.6",
+    "@opennextjs/cloudflare": "1.21.0",
     "@types/node": "22.14.0",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
-    "eslint": "8.56.0",
-    "eslint-config-next": "14.2.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1",
     "postcss": "8.5.3",
     "tailwindcss": "3.4.17",
     "typescript": "5.8.2",
